@@ -1,0 +1,426 @@
+{
+	"code": 0,
+	"data": [
+		{
+			"path": "/home",
+			"name": "home",
+			"component": "home",
+			"meta": {
+				"title": "message.router.home",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": true,
+				"isIframe": false,
+				"roles": ["guanliyuan"],
+				"icon": "el-icon-s-home"
+			}
+		},
+		{
+			"path": "/xtyhgl",
+			"name": "xtyhgl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "系统用户管理",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["guanliyuan"],
+				"icon": "el-icon-s-custom"
+			},
+			"children": [
+				{
+					"path": "/guanliyuan/1",
+					"name": "guanliyuan",
+					"component": "guanliyuan/index",
+					"meta": {
+						"title": "管理员用户",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["guanliyuan"],
+						"icon": "el-icon-user-solid"
+					}
+				}
+			]
+		},
+{
+			"path": "/xinwentongzhigl",
+			"name": "xinwentongzhigl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "站内信息管理",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["guanliyuan"],
+				"icon": "el-icon-document"
+			},
+			"children": [
+				{
+					"path": "/xinwentongzhi/1",
+					"name": "xinwentongzhi",
+					"component": "xinwentongzhi/index",
+					"meta": {
+						"title": "站内信息设置",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["guanliyuan"],
+						"icon": "el-icon-edit-outline"
+					}
+				}
+			]
+		},
+{
+			"path": "/bhtgl",
+			"name": "bhtgl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "轮播图设置",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["guanliyuan"],
+				"icon": "el-icon-picture"
+			},
+			"children": [
+				{
+					"path": "/bianhuantu/1",
+					"name": "bianhuantu",
+					"component": "bianhuantu/index",
+					"meta": {
+						"title": "轮播图设置",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["guanliyuan"],
+						"icon": "el-icon-picture-outline"
+					}
+				}
+			]
+		},
+{
+			"path": "/liuyanbangl",
+			"name": "liuyanbangl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "留言管理",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["guanliyuan"],
+				"icon": "el-icon-chat-dot-round"
+			},
+			"children": [
+				{
+					"path": "/liuyanban/1",
+					"name": "liuyanban",
+					"component": "liuyanban/index",
+					"meta": {
+						"title": "留言管理",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["guanliyuan"],
+						"icon": "el-icon-chat-line-round"
+					}
+				}
+			]
+		},
+{
+			"path": "/yonghuglygl",
+			"name": "yonghuglygl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "用户管理",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["guanliyuan"],
+				"icon": "el-icon-user"
+			},
+			"children": [
+				{
+					"path": "/yonghuxinxi/1",
+					"name": "yonghuxinxi",
+					"component": "yonghuxinxi/index",
+					"meta": {
+						"title": "用户查询",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["guanliyuan"],
+						"icon": "el-icon-search"
+					}
+				}
+			]
+		},
+{
+			"path": "/qiyeglygl",
+			"name": "qiyeglygl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "企业管理",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["guanliyuan"],
+				"icon": "el-icon-office-building"
+			},
+			"children": [
+				{
+					"path": "/qiyexinxi/1",
+					"name": "qiyexinxi",
+					"component": "qiyexinxi/index",
+					"meta": {
+						"title": "企业查询",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["guanliyuan"],
+						"icon": "el-icon-search"
+					}
+				}
+			]
+		},
+{
+			"path": "/jianlitoudiglygl",
+			"name": "jianlitoudiglygl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "简历投递管理",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["guanliyuan"],
+				"icon": "el-icon-s-order"
+			},
+			"children": [
+				{
+					"path": "/jianlitoudi/1",
+					"name": "jianlitoudi",
+					"component": "jianlitoudi/index",
+					"meta": {
+						"title": "简历投递查询",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["guanliyuan"],
+						"icon": "el-icon-document-copy"
+					}
+				}
+			]
+		},
+{
+			"path": "/jianliglygl",
+			"name": "jianliglygl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "简历管理",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["guanliyuan"],
+				"icon": "el-icon-folder"
+			},
+			"children": [
+				{
+					"path": "/jianlixinxi/1",
+					"name": "jianlixinxi",
+					"component": "jianlixinxi/index",
+					"meta": {
+						"title": "简历查询",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["guanliyuan"],
+						"icon": "el-icon-document"
+					}
+				}
+			]
+		},
+{
+			"path": "/xiaoxitongzhiglygl",
+			"name": "xiaoxitongzhiglygl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "消息通知管理",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["guanliyuan"],
+				"icon": "el-icon-bell"
+			},
+			"children": [
+				{
+					"path": "/xiaoxitongzhi/1",
+					"name": "xiaoxitongzhi",
+					"component": "xiaoxitongzhi/index",
+					"meta": {
+						"title": "消息通知查询",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["guanliyuan"],
+						"icon": "el-icon-message"
+					}
+				}
+			]
+		},
+{
+			"path": "/gangweiglygl",
+			"name": "gangweiglygl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "岗位管理",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["guanliyuan"],
+				"icon": "el-icon-suitcase"
+			},
+			"children": [
+				{
+					"path": "/gangweixinxi/1",
+					"name": "gangweixinxi",
+					"component": "gangweixinxi/index",
+					"meta": {
+						"title": "岗位查询",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["guanliyuan"],
+						"icon": "el-icon-search"
+					}
+				}
+			]
+		},
+{
+			"path": "/yonghupianhaoglygl",
+			"name": "yonghupianhaoglygl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "用户偏好管理",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["guanliyuan"],
+				"icon": "el-icon-star-on"
+			},
+			"children": [
+				{
+					"path": "/yonghupianhao/1",
+					"name": "yonghupianhao",
+					"component": "yonghupianhao/index",
+					"meta": {
+						"title": "用户偏好查询",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["guanliyuan"],
+						"icon": "el-icon-star-off"
+					}
+				}
+			]
+		},
+{
+			"path": "/jianlitoudiglytj",
+			"name": "jianlitoudiglytj",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "简历投递统计",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["guanliyuan"],
+				"icon": "el-icon-data-analysis"
+			},
+			"children": [
+				{
+					"path": "/jianlitoudi_tj_gangweimingcheng/1",
+					"name": "jianlitoudi_tj_gangweimingcheng",
+					"component": "jianlitoudi_tj_gangweimingcheng/index",
+					"meta": {
+						"title": "按岗位名称统计",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["guanliyuan"],
+						"icon": "el-icon-pie-chart"
+					}
+				}
+			]
+		},
+
+
+
+
+		
+		
+
+		{
+			"path": "/resetPass",
+			"name": "resetPass",
+			"component": "resetPass/index",
+			"meta": {
+				"title": "message.router.resetPass",
+				"isLink": "",
+				"isHide": true,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["guanliyuan"],
+				"icon": "el-icon-key"
+			}
+		}
+	]
+}

@@ -1,0 +1,8 @@
+spring:
+ application:
+  name: backend
+ profiles:  #  这里代表生效哪个文件
+  active: dev
+
+
+

@@ -1,0 +1,200 @@
+{
+	"code": 0,
+	"data": [
+		{
+			"path": "/home",
+			"name": "home",
+			"component": "home",
+			"meta": {
+				"title": "message.router.home",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": true,
+				"isIframe": false,
+				"roles": ["qiye"],
+				"icon": "el-icon-s-home"
+			}
+		},
+		{
+			"path": "/qiyexinxigrzlgl",
+			"name": "qiyexinxigrzlgl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "个人资料管理",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["qiye"],
+				"icon": "el-icon-user-solid"
+			},
+			"children": [
+				{
+					"path": "/qiyexinxi_updt2/1",
+					"name": "qiyexinxi_updt2",
+					"component": "qiyexinxi/personal/index",
+					"meta": {
+						"title": "修改个人资料",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["qiye"],
+						"icon": "el-icon-edit"
+					}
+				}
+			]
+		},
+{
+			"path": "/gangweiqiyegl",
+			"name": "gangweiqiyegl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "岗位管理",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["qiye"],
+				"icon": "el-icon-suitcase"
+			},
+			"children": [
+				{
+					"path": "/gangweixinxi/1",
+					"name": "gangweixinxi",
+					"component": "gangweixinxi/index",
+					"meta": {
+						"title": "岗位查询",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["qiye"],
+						"icon": "el-icon-search"
+					}
+				}
+			]
+		},
+{
+			"path": "/jianlitoudiqiyegl",
+			"name": "jianlitoudiqiyegl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "简历投递管理",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["qiye"],
+				"icon": "el-icon-s-order"
+			},
+			"children": [
+				{
+					"path": "/jianlitoudi/1",
+					"name": "jianlitoudi",
+					"component": "jianlitoudi/index",
+					"meta": {
+						"title": "简历投递查询",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["qiye"],
+						"icon": "el-icon-document-copy"
+					}
+				}
+			]
+		},
+{
+			"path": "/xiaoxitongzhiqiyegl",
+			"name": "xiaoxitongzhiqiyegl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "消息通知管理",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["qiye"],
+				"icon": "el-icon-bell"
+			},
+			"children": [
+				{
+					"path": "/jianlitoudi_xiaoxitongzhi/1",
+					"name": "jianlitoudi_xiaoxitongzhi",
+					"component": "xiaoxitongzhi/jianlitoudi_xiaoxitongzhi",
+					"meta": {
+						"title": "消息通知添加",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["qiye"],
+						"icon": "el-icon-plus"
+					}
+				},
+{
+					"path": "/xiaoxitongzhi/1",
+					"name": "xiaoxitongzhi",
+					"component": "xiaoxitongzhi/index",
+					"meta": {
+						"title": "消息通知查询",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["qiye"],
+						"icon": "el-icon-message"
+					}
+				}
+			]
+		},
+
+
+
+
+		
+		{
+			"path": "/xiaoxitongzhiAdd",
+			"name": "xiaoxitongzhiAdd",
+			"component": "xiaoxitongzhi/xiaoxitongzhi_addlbdq",
+			"meta": {
+				"title": "消息通知添加",
+				"isLink": "",
+				"isHide": true,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["qiye"],
+				"icon": "el-icon-plus"
+			}
+		},
+		
+
+		{
+			"path": "/resetPass",
+			"name": "resetPass",
+			"component": "resetPass/index",
+			"meta": {
+				"title": "message.router.resetPass",
+				"isLink": "",
+				"isHide": true,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["qiye"],
+				"icon": "el-icon-key"
+			}
+		}
+	]
+}

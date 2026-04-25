@@ -1,0 +1,200 @@
+{
+	"code": 0,
+	"data": [
+		{
+			"path": "/home",
+			"name": "home",
+			"component": "home",
+			"meta": {
+				"title": "message.router.home",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": true,
+				"isIframe": false,
+				"roles": ["yonghu"],
+				"icon": "iconfont icon-shouye"
+			}
+		},
+		{
+			"path": "/yonghuxinxigrzlgl",
+			"name": "yonghuxinxigrzlgl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "个人资料管理",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["yonghu"],
+				"icon": "el-icon-s-grid"
+			},
+			"children": [
+				{
+					"path": "/yonghuxinxi_updt2/1",
+					"name": "yonghuxinxi_updt2",
+					"component": "yonghuxinxi/personal/index",
+					"meta": {
+						"title": "修改个人资料",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["yonghu"],
+						"icon": "iconfont icon-caidan"
+					}
+				}
+			]
+		},
+{
+			"path": "/jianlitoudiyonghugl",
+			"name": "jianlitoudiyonghugl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "简历投递管理",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["yonghu"],
+				"icon": "el-icon-s-grid"
+			},
+			"children": [
+				{
+					"path": "/gangweixinxi_jianlitoudi/1",
+					"name": "gangweixinxi_jianlitoudi",
+					"component": "jianlitoudi/gangweixinxi_jianlitoudi",
+					"meta": {
+						"title": "简历投递添加",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["yonghu"],
+						"icon": "iconfont icon-caidan"
+					}
+				},
+{
+					"path": "/jianlitoudi/1",
+					"name": "jianlitoudi",
+					"component": "jianlitoudi/index",
+					"meta": {
+						"title": "简历投递查询",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["yonghu"],
+						"icon": "iconfont icon-caidan"
+					}
+				}
+			]
+		},
+{
+			"path": "/jianliyonghugl",
+			"name": "jianliyonghugl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "简历管理",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["yonghu"],
+				"icon": "el-icon-s-grid"
+			},
+			"children": [
+				{
+					"path": "/jianlixinxi/1",
+					"name": "jianlixinxi",
+					"component": "jianlixinxi/index",
+					"meta": {
+						"title": "简历查询",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["yonghu"],
+						"icon": "iconfont icon-caidan"
+					}
+				}
+			]
+		},
+{
+			"path": "/xiaoxitongzhiyonghugl",
+			"name": "xiaoxitongzhiyonghugl",
+			"component": "layout/routerView/parent",
+			"meta": {
+				"title": "消息通知管理",
+				"isLink": "",
+				"isHide": false,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["yonghu"],
+				"icon": "el-icon-s-grid"
+			},
+			"children": [
+				{
+					"path": "/xiaoxitongzhi/1",
+					"name": "xiaoxitongzhi",
+					"component": "xiaoxitongzhi/index",
+					"meta": {
+						"title": "消息通知查询",
+						"isLink": "",
+						"isHide": false,
+						"isKeepAlive": true,
+						"isAffix": false,
+						"isIframe": false,
+						"roles": ["yonghu"],
+						"icon": "iconfont icon-caidan"
+					}
+				}
+			]
+		},
+
+
+
+
+		
+		{
+			"path": "/jianlitoudiAdd",
+			"name": "jianlitoudiAdd",
+			"component": "jianlitoudi/jianlitoudi_addlbdq",
+			"meta": {
+				"title": "简历投递添加",
+				"isLink": "",
+				"isHide": true,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["yonghu"],
+				"icon": "el-icon-school"
+			}
+		},
+		
+
+		{
+			"path": "/resetPass",
+			"name": "resetPass",
+			"component": "resetPass/index",
+			"meta": {
+				"title": "message.router.resetPass",
+				"isLink": "",
+				"isHide": true,
+				"isKeepAlive": true,
+				"isAffix": false,
+				"isIframe": false,
+				"roles": ["yonghu"],
+				"icon": "el-icon-s-grid"
+			}
+		}
+	]
+}

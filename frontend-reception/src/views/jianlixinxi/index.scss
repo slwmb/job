@@ -1,0 +1,93 @@
+.avatar-uploader-icon {
+  border: 1px dashed #d9d9d9;
+  border-radius: 6px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  font-size: 28px;
+  color: #8c939d;
+  width: 120px;
+  height:120px;
+  line-height: 120px;
+  text-align: center;
+}
+.avatar {
+  width: 120px;
+  height: 120px;
+  display: block;
+}
+
+// 性别图标样式
+.gender-icon {
+  cursor: pointer;
+  display: inline-block;
+  padding: 8px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  
+  &:hover {
+    background: rgba(25, 118, 210, 0.1);
+    transform: scale(1.1);
+  }
+  
+  .gender-male {
+    font-size: 20px;
+    color: #1976d2;
+  }
+  
+  .gender-female {
+    font-size: 20px;
+    color: #e91e63;
+  }
+}
+
+// 按钮样式 - 统一蓝白配色
+.user-search {
+  .el-button--warning,
+  .el-button--primary,
+  .el-button--success,
+  .el-button--danger,
+  .el-button--info {
+    background: #1976d2 !important;
+    border-color: #1976d2 !important;
+    color: #ffffff !important;
+    
+    &:hover {
+      background: #1565c0 !important;
+      border-color: #1565c0 !important;
+      color: #ffffff !important;
+    }
+  }
+}
+
+// 表格操作按钮样式
+.el-table {
+  .el-button--success,
+  .el-button--danger,
+  .el-button--primary {
+    background: #1976d2 !important;
+    border-color: #1976d2 !important;
+    color: #ffffff !important;
+    
+    &:hover {
+      background: #1565c0 !important;
+      border-color: #1565c0 !important;
+      color: #ffffff !important;
+    }
+  }
+}
+
+// 对话框按钮样式
+.dialog-footer {
+  .el-button--primary {
+    background: #1976d2 !important;
+    border-color: #1976d2 !important;
+    color: #ffffff !important;
+    
+    &:hover {
+      background: #1565c0 !important;
+      border-color: #1565c0 !important;
+      color: #ffffff !important;
+    }
+  }
+}
